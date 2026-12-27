@@ -1,0 +1,15 @@
+{
+  "name": "pc-laptop-server",
+  "version": "1.0.0",
+  "description": "Render server for PC & LAPTOP web application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
